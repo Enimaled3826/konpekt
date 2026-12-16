@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    </head>
+    <body>
+        <header class="pril">
+        <br>
+        
+        <h1>Пишите конспект и запоминайте</h1>
+
+        <div>
+
+        </div>
+        
+        <br>
+
+        <div class="kon">
+            <textarea name="notes" id="area" class="text" placeholder="Введите конспект"></textarea>
+        </div>
+
+        <br>
+
+        <div class="kn">
+            <button class="dow" id="dow">Скачать файл</button>
+            <br>
+
+            <br>
+            <button class="ot" id="ot">Отправить</button>
+            <br>
+
+            <br>
+            <button class="del" id="del">Очистить</button>
+        </div>
+
+        <p>Приложение написано исключительно для студентов</p>
+        </header>
+
+        <script src="rabota.js"></script>
+
+<script>
+  const textarea = document.getElementById('area');
+  const clearBtn = document.getElementById('del');
+
+  clearBtn.addEventListener('click', () => {
+    textarea.value = '';
+  });
+</script>
+    </body>
+    </html>
